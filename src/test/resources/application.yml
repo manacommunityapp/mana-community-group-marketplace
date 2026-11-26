@@ -16,6 +16,9 @@ app:
   jwt:
     secret: test-secret-key-for-testing-only-not-for-production-use-at-all
     expiration-ms: 86400000
+  security:
+    jwt:
+      secret: test-secret-key-for-testing-only-not-for-production-use-at-all
+      expiration-ms: 86400000
   cors:
-    allowed-origins:
-      - "http://localhost:5173"
+    allowed-origins: "http://localhost:5173"
